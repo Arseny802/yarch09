@@ -1,12 +1,12 @@
 # Dependency time ---------------------------------------
 ARG BASE_DEPENDENCY_IMAGE=bionicpro-cpp-builder
-FROM ${BASE_DEPENDENCY_IMAGE}:latest AS kb_cpp_builder
-FROM kb_cpp_builder AS bionicpro_reports_dependecies
+FROM ${BASE_DEPENDENCY_IMAGE}:latest AS bionicpro_reports_cpp_builder
+FROM bionicpro_reports_cpp_builder AS bionicpro_reports_dependecies
 
 ARG build_dir=/bionicpro_reports/build
 
 ADD ./conanfile.txt /bionicpro_reports/deps/conanfile.txt
-COPY --from=kb_cpp_builder /deps/conanprofile.txt /bionicpro_reports/deps/conanprofile.txt
+COPY --from=bionicpro_reports_cpp_builder /deps/conanprofile.txt /bionicpro_reports/deps/conanprofile.txt
 
 RUN /root/.local/bin/conan install \
   /bionicpro_reports/deps/conanfile.txt \

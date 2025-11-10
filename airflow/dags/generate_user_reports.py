@@ -67,7 +67,8 @@ def create_user_report_table(**kwargs):
         muscles_used String,
         event_type String DEFAULT '',
         event_value String DEFAULT '',
-        event_timestamp DateTime DEFAULT '1970-01-01 00:00:00'
+        event_timestamp DateTime DEFAULT '1970-01-01 00:00:00',
+        last_updated DateTime DEFAULT now()
     ) ENGINE = MergeTree()
     ORDER BY (user_id, date, event_timestamp);
     """
@@ -192,7 +193,8 @@ def generate_and_upload_reports(**kwargs):
 
         # ClickHouse
         try:
-            # Добавляем last_updated = now()
+            df["event_type"] = df["event_type"].fillna("")
+            df["event_value"] = df["event_value"].fillna("")
             rows = [
                 tuple(row) + (datetime.now(),) for row in df.itertuples(index=False)
             ]

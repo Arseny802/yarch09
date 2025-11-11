@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<yandex>
+  <!-- Глобальные настройки для всех пользователей -->
+  <profiles>
+    <default>
+      <log_queries>1</log_queries>
+      <log_query_threads>1</log_query_threads>
+      <log_profile_events>1</log_profile_events>
+      <stream_like_engine_allow_direct_select>1</stream_like_engine_allow_direct_select>
+      <!-- Отключаем лимит на партиции -->
+      <max_partitions_per_insert_block>0</max_partitions_per_insert_block>
+      <!-- Также можно увеличить другие лимиты при необходимости -->
+      <max_insert_block_size>1000000</max_insert_block_size>
+      <max_block_size>100000</max_block_size>
+    </default>
+  </profiles>
+
+  <!-- Настройки пользователей -->
+  <users>
+    <default>
+      <password></password>
+    </default>
+  </users>
+
+  <!-- Параметры сервера -->
+  <max_table_size_to_drop>0</max_table_size_to_drop>
+  <max_table_size_to_drop>0</max_table_size_to_drop>
+</yandex>

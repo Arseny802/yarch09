@@ -1,0 +1,1200 @@
+dn: ou=People,dc=bionicpro,dc=corp
+objectClass: top
+objectClass: organizationalUnit
+ou: People
+
+dn: ou=Roles,dc=bionicpro,dc=corp
+objectClass: top
+objectClass: organizationalUnit
+ou: Roles
+
+dn: uid=user1,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Ольга Морозов
+sn: Морозов
+givenName: Ольга
+uid: user1
+mail: user1@bionicpro.com
+userPassword: password123
+
+dn: uid=user2,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Татьяна Морозов
+sn: Морозов
+givenName: Татьяна
+uid: user2
+mail: user2@bionicpro.com
+userPassword: password123
+
+dn: uid=user3,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Мария Иванов
+sn: Иванов
+givenName: Мария
+uid: user3
+mail: user3@bionicpro.com
+userPassword: password123
+
+dn: uid=user4,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Елена Волкова
+sn: Волкова
+givenName: Елена
+uid: user4
+mail: user4@bionicpro.com
+userPassword: password123
+
+dn: uid=user5,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Ольга Волкова
+sn: Волкова
+givenName: Ольга
+uid: user5
+mail: user5@bionicpro.com
+userPassword: password123
+
+dn: uid=user6,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Дмитрий Волкова
+sn: Волкова
+givenName: Дмитрий
+uid: user6
+mail: user6@bionicpro.com
+userPassword: password123
+
+dn: uid=user7,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Алексей Волкова
+sn: Волкова
+givenName: Алексей
+uid: user7
+mail: user7@bionicpro.com
+userPassword: password123
+
+dn: uid=user8,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Алексей Сидорова
+sn: Сидорова
+givenName: Алексей
+uid: user8
+mail: user8@bionicpro.com
+userPassword: password123
+
+dn: uid=user9,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Мария Орлова
+sn: Орлова
+givenName: Мария
+uid: user9
+mail: user9@bionicpro.com
+userPassword: password123
+
+dn: uid=user10,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Алексей Сидорова
+sn: Сидорова
+givenName: Алексей
+uid: user10
+mail: user10@bionicpro.com
+userPassword: password123
+
+dn: uid=user11,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Иван Кузнецов
+sn: Кузнецов
+givenName: Иван
+uid: user11
+mail: user11@bionicpro.com
+userPassword: password123
+
+dn: uid=user12,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Ольга Орлова
+sn: Орлова
+givenName: Ольга
+uid: user12
+mail: user12@bionicpro.com
+userPassword: password123
+
+dn: uid=user13,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Павел Иванов
+sn: Иванов
+givenName: Павел
+uid: user13
+mail: user13@bionicpro.com
+userPassword: password123
+
+dn: uid=user14,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Сергей Сидорова
+sn: Сидорова
+givenName: Сергей
+uid: user14
+mail: user14@bionicpro.com
+userPassword: password123
+
+dn: uid=user15,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Иван Иванов
+sn: Иванов
+givenName: Иван
+uid: user15
+mail: user15@bionicpro.com
+userPassword: password123
+
+dn: uid=user16,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Елена Петров
+sn: Петров
+givenName: Елена
+uid: user16
+mail: user16@bionicpro.com
+userPassword: password123
+
+dn: uid=user17,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Павел Иванов
+sn: Иванов
+givenName: Павел
+uid: user17
+mail: user17@bionicpro.com
+userPassword: password123
+
+dn: uid=user18,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Елена Смирнов
+sn: Смирнов
+givenName: Елена
+uid: user18
+mail: user18@bionicpro.com
+userPassword: password123
+
+dn: uid=user19,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Дмитрий Морозов
+sn: Морозов
+givenName: Дмитрий
+uid: user19
+mail: user19@bionicpro.com
+userPassword: password123
+
+dn: uid=user20,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Ольга Морозов
+sn: Морозов
+givenName: Ольга
+uid: user20
+mail: user20@bionicpro.com
+userPassword: password123
+
+dn: uid=user21,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Сергей Сидорова
+sn: Сидорова
+givenName: Сергей
+uid: user21
+mail: user21@bionicpro.com
+userPassword: password123
+
+dn: uid=user22,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Алексей Иванов
+sn: Иванов
+givenName: Алексей
+uid: user22
+mail: user22@bionicpro.com
+userPassword: password123
+
+dn: uid=user23,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Татьяна Кузнецов
+sn: Кузнецов
+givenName: Татьяна
+uid: user23
+mail: user23@bionicpro.com
+userPassword: password123
+
+dn: uid=user24,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Алексей Орлова
+sn: Орлова
+givenName: Алексей
+uid: user24
+mail: user24@bionicpro.com
+userPassword: password123
+
+dn: uid=user25,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Павел Смирнов
+sn: Смирнов
+givenName: Павел
+uid: user25
+mail: user25@bionicpro.com
+userPassword: password123
+
+dn: uid=user26,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Алексей Иванов
+sn: Иванов
+givenName: Алексей
+uid: user26
+mail: user26@bionicpro.com
+userPassword: password123
+
+dn: uid=user27,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Алексей Иванов
+sn: Иванов
+givenName: Алексей
+uid: user27
+mail: user27@bionicpro.com
+userPassword: password123
+
+dn: uid=user28,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Дмитрий Смирнов
+sn: Смирнов
+givenName: Дмитрий
+uid: user28
+mail: user28@bionicpro.com
+userPassword: password123
+
+dn: uid=user29,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Елена Смирнов
+sn: Смирнов
+givenName: Елена
+uid: user29
+mail: user29@bionicpro.com
+userPassword: password123
+
+dn: uid=user30,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Дмитрий Сидорова
+sn: Сидорова
+givenName: Дмитрий
+uid: user30
+mail: user30@bionicpro.com
+userPassword: password123
+
+dn: uid=user31,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Алексей Сидорова
+sn: Сидорова
+givenName: Алексей
+uid: user31
+mail: user31@bionicpro.com
+userPassword: password123
+
+dn: uid=user32,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Ольга Кузнецов
+sn: Кузнецов
+givenName: Ольга
+uid: user32
+mail: user32@bionicpro.com
+userPassword: password123
+
+dn: uid=user33,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Алексей Лебедев
+sn: Лебедев
+givenName: Алексей
+uid: user33
+mail: user33@bionicpro.com
+userPassword: password123
+
+dn: uid=user34,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Ольга Лебедев
+sn: Лебедев
+givenName: Ольга
+uid: user34
+mail: user34@bionicpro.com
+userPassword: password123
+
+dn: uid=user35,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Мария Петров
+sn: Петров
+givenName: Мария
+uid: user35
+mail: user35@bionicpro.com
+userPassword: password123
+
+dn: uid=user36,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Дмитрий Кузнецов
+sn: Кузнецов
+givenName: Дмитрий
+uid: user36
+mail: user36@bionicpro.com
+userPassword: password123
+
+dn: uid=user37,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Дмитрий Волкова
+sn: Волкова
+givenName: Дмитрий
+uid: user37
+mail: user37@bionicpro.com
+userPassword: password123
+
+dn: uid=user38,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Павел Сидорова
+sn: Сидорова
+givenName: Павел
+uid: user38
+mail: user38@bionicpro.com
+userPassword: password123
+
+dn: uid=user39,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Ольга Орлова
+sn: Орлова
+givenName: Ольга
+uid: user39
+mail: user39@bionicpro.com
+userPassword: password123
+
+dn: uid=user40,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Павел Волкова
+sn: Волкова
+givenName: Павел
+uid: user40
+mail: user40@bionicpro.com
+userPassword: password123
+
+dn: uid=user41,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Павел Смирнов
+sn: Смирнов
+givenName: Павел
+uid: user41
+mail: user41@bionicpro.com
+userPassword: password123
+
+dn: uid=user42,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Татьяна Кузнецов
+sn: Кузнецов
+givenName: Татьяна
+uid: user42
+mail: user42@bionicpro.com
+userPassword: password123
+
+dn: uid=user43,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Дмитрий Фёдоров
+sn: Фёдоров
+givenName: Дмитрий
+uid: user43
+mail: user43@bionicpro.com
+userPassword: password123
+
+dn: uid=user44,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Мария Кузнецов
+sn: Кузнецов
+givenName: Мария
+uid: user44
+mail: user44@bionicpro.com
+userPassword: password123
+
+dn: uid=user45,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Татьяна Смирнов
+sn: Смирнов
+givenName: Татьяна
+uid: user45
+mail: user45@bionicpro.com
+userPassword: password123
+
+dn: uid=user46,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Дмитрий Фёдоров
+sn: Фёдоров
+givenName: Дмитрий
+uid: user46
+mail: user46@bionicpro.com
+userPassword: password123
+
+dn: uid=user47,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Иван Орлова
+sn: Орлова
+givenName: Иван
+uid: user47
+mail: user47@bionicpro.com
+userPassword: password123
+
+dn: uid=user48,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Сергей Орлова
+sn: Орлова
+givenName: Сергей
+uid: user48
+mail: user48@bionicpro.com
+userPassword: password123
+
+dn: uid=user49,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Анна Петров
+sn: Петров
+givenName: Анна
+uid: user49
+mail: user49@bionicpro.com
+userPassword: password123
+
+dn: uid=user50,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Ольга Лебедев
+sn: Лебедев
+givenName: Ольга
+uid: user50
+mail: user50@bionicpro.com
+userPassword: password123
+
+dn: uid=user51,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Мария Лебедев
+sn: Лебедев
+givenName: Мария
+uid: user51
+mail: user51@bionicpro.com
+userPassword: password123
+
+dn: uid=user52,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Павел Волкова
+sn: Волкова
+givenName: Павел
+uid: user52
+mail: user52@bionicpro.com
+userPassword: password123
+
+dn: uid=user53,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Татьяна Петров
+sn: Петров
+givenName: Татьяна
+uid: user53
+mail: user53@bionicpro.com
+userPassword: password123
+
+dn: uid=user54,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Ольга Смирнов
+sn: Смирнов
+givenName: Ольга
+uid: user54
+mail: user54@bionicpro.com
+userPassword: password123
+
+dn: uid=user55,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Анна Петров
+sn: Петров
+givenName: Анна
+uid: user55
+mail: user55@bionicpro.com
+userPassword: password123
+
+dn: uid=user56,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Ольга Лебедев
+sn: Лебедев
+givenName: Ольга
+uid: user56
+mail: user56@bionicpro.com
+userPassword: password123
+
+dn: uid=user57,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Анна Лебедев
+sn: Лебедев
+givenName: Анна
+uid: user57
+mail: user57@bionicpro.com
+userPassword: password123
+
+dn: uid=user58,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Дмитрий Лебедев
+sn: Лебедев
+givenName: Дмитрий
+uid: user58
+mail: user58@bionicpro.com
+userPassword: password123
+
+dn: uid=user59,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Дмитрий Фёдоров
+sn: Фёдоров
+givenName: Дмитрий
+uid: user59
+mail: user59@bionicpro.com
+userPassword: password123
+
+dn: uid=user60,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Павел Петров
+sn: Петров
+givenName: Павел
+uid: user60
+mail: user60@bionicpro.com
+userPassword: password123
+
+dn: uid=user61,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Елена Фёдоров
+sn: Фёдоров
+givenName: Елена
+uid: user61
+mail: user61@bionicpro.com
+userPassword: password123
+
+dn: uid=user62,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Ольга Петров
+sn: Петров
+givenName: Ольга
+uid: user62
+mail: user62@bionicpro.com
+userPassword: password123
+
+dn: uid=user63,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Дмитрий Волкова
+sn: Волкова
+givenName: Дмитрий
+uid: user63
+mail: user63@bionicpro.com
+userPassword: password123
+
+dn: uid=user64,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Мария Волкова
+sn: Волкова
+givenName: Мария
+uid: user64
+mail: user64@bionicpro.com
+userPassword: password123
+
+dn: uid=user65,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Татьяна Лебедев
+sn: Лебедев
+givenName: Татьяна
+uid: user65
+mail: user65@bionicpro.com
+userPassword: password123
+
+dn: uid=user66,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Сергей Фёдоров
+sn: Фёдоров
+givenName: Сергей
+uid: user66
+mail: user66@bionicpro.com
+userPassword: password123
+
+dn: uid=user67,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Дмитрий Лебедев
+sn: Лебедев
+givenName: Дмитрий
+uid: user67
+mail: user67@bionicpro.com
+userPassword: password123
+
+dn: uid=user68,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Сергей Смирнов
+sn: Смирнов
+givenName: Сергей
+uid: user68
+mail: user68@bionicpro.com
+userPassword: password123
+
+dn: uid=user69,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Татьяна Фёдоров
+sn: Фёдоров
+givenName: Татьяна
+uid: user69
+mail: user69@bionicpro.com
+userPassword: password123
+
+dn: uid=user70,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Павел Сидорова
+sn: Сидорова
+givenName: Павел
+uid: user70
+mail: user70@bionicpro.com
+userPassword: password123
+
+dn: uid=user71,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Иван Орлова
+sn: Орлова
+givenName: Иван
+uid: user71
+mail: user71@bionicpro.com
+userPassword: password123
+
+dn: uid=user72,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Мария Иванов
+sn: Иванов
+givenName: Мария
+uid: user72
+mail: user72@bionicpro.com
+userPassword: password123
+
+dn: uid=user73,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Елена Фёдоров
+sn: Фёдоров
+givenName: Елена
+uid: user73
+mail: user73@bionicpro.com
+userPassword: password123
+
+dn: uid=user74,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Сергей Сидорова
+sn: Сидорова
+givenName: Сергей
+uid: user74
+mail: user74@bionicpro.com
+userPassword: password123
+
+dn: uid=user75,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Татьяна Иванов
+sn: Иванов
+givenName: Татьяна
+uid: user75
+mail: user75@bionicpro.com
+userPassword: password123
+
+dn: uid=admin1,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Admin One
+sn: One
+givenName: Admin
+uid: admin1
+mail: admin1@bionicpro.com
+userPassword: admin123
+
+dn: uid=prothetic1,ou=People,dc=bionicpro,dc=corp
+objectClass: inetOrgPerson
+objectClass: organizationalPerson
+objectClass: person
+objectClass: top
+cn: Prothetic One
+sn: One
+givenName: Prothetic
+uid: prothetic1
+mail: prothetic1@bionicpro.com
+userPassword: prothetic123
+
+dn: cn=user,ou=Roles,dc=bionicpro,dc=corp
+objectClass: top
+objectClass: groupOfNames
+cn: user
+member: uid=user1,ou=People,dc=bionicpro,dc=corp
+member: uid=user2,ou=People,dc=bionicpro,dc=corp
+member: uid=user3,ou=People,dc=bionicpro,dc=corp
+member: uid=user4,ou=People,dc=bionicpro,dc=corp
+member: uid=user5,ou=People,dc=bionicpro,dc=corp
+member: uid=user6,ou=People,dc=bionicpro,dc=corp
+member: uid=user7,ou=People,dc=bionicpro,dc=corp
+member: uid=user8,ou=People,dc=bionicpro,dc=corp
+member: uid=user9,ou=People,dc=bionicpro,dc=corp
+member: uid=user10,ou=People,dc=bionicpro,dc=corp
+member: uid=user11,ou=People,dc=bionicpro,dc=corp
+member: uid=user12,ou=People,dc=bionicpro,dc=corp
+member: uid=user13,ou=People,dc=bionicpro,dc=corp
+member: uid=user14,ou=People,dc=bionicpro,dc=corp
+member: uid=user15,ou=People,dc=bionicpro,dc=corp
+member: uid=user16,ou=People,dc=bionicpro,dc=corp
+member: uid=user17,ou=People,dc=bionicpro,dc=corp
+member: uid=user18,ou=People,dc=bionicpro,dc=corp
+member: uid=user19,ou=People,dc=bionicpro,dc=corp
+member: uid=user20,ou=People,dc=bionicpro,dc=corp
+member: uid=user21,ou=People,dc=bionicpro,dc=corp
+member: uid=user22,ou=People,dc=bionicpro,dc=corp
+member: uid=user23,ou=People,dc=bionicpro,dc=corp
+member: uid=user24,ou=People,dc=bionicpro,dc=corp
+member: uid=user25,ou=People,dc=bionicpro,dc=corp
+member: uid=user26,ou=People,dc=bionicpro,dc=corp
+member: uid=user27,ou=People,dc=bionicpro,dc=corp
+member: uid=user28,ou=People,dc=bionicpro,dc=corp
+member: uid=user29,ou=People,dc=bionicpro,dc=corp
+member: uid=user30,ou=People,dc=bionicpro,dc=corp
+member: uid=user31,ou=People,dc=bionicpro,dc=corp
+member: uid=user32,ou=People,dc=bionicpro,dc=corp
+member: uid=user33,ou=People,dc=bionicpro,dc=corp
+member: uid=user34,ou=People,dc=bionicpro,dc=corp
+member: uid=user35,ou=People,dc=bionicpro,dc=corp
+member: uid=user36,ou=People,dc=bionicpro,dc=corp
+member: uid=user37,ou=People,dc=bionicpro,dc=corp
+member: uid=user38,ou=People,dc=bionicpro,dc=corp
+member: uid=user39,ou=People,dc=bionicpro,dc=corp
+member: uid=user40,ou=People,dc=bionicpro,dc=corp
+member: uid=user41,ou=People,dc=bionicpro,dc=corp
+member: uid=user42,ou=People,dc=bionicpro,dc=corp
+member: uid=user43,ou=People,dc=bionicpro,dc=corp
+member: uid=user44,ou=People,dc=bionicpro,dc=corp
+member: uid=user45,ou=People,dc=bionicpro,dc=corp
+member: uid=user46,ou=People,dc=bionicpro,dc=corp
+member: uid=user47,ou=People,dc=bionicpro,dc=corp
+member: uid=user48,ou=People,dc=bionicpro,dc=corp
+member: uid=user49,ou=People,dc=bionicpro,dc=corp
+member: uid=user50,ou=People,dc=bionicpro,dc=corp
+member: uid=user51,ou=People,dc=bionicpro,dc=corp
+member: uid=user52,ou=People,dc=bionicpro,dc=corp
+member: uid=user53,ou=People,dc=bionicpro,dc=corp
+member: uid=user54,ou=People,dc=bionicpro,dc=corp
+member: uid=user55,ou=People,dc=bionicpro,dc=corp
+member: uid=user56,ou=People,dc=bionicpro,dc=corp
+member: uid=user57,ou=People,dc=bionicpro,dc=corp
+member: uid=user58,ou=People,dc=bionicpro,dc=corp
+member: uid=user59,ou=People,dc=bionicpro,dc=corp
+member: uid=user60,ou=People,dc=bionicpro,dc=corp
+member: uid=user61,ou=People,dc=bionicpro,dc=corp
+member: uid=user62,ou=People,dc=bionicpro,dc=corp
+member: uid=user63,ou=People,dc=bionicpro,dc=corp
+member: uid=user64,ou=People,dc=bionicpro,dc=corp
+member: uid=user65,ou=People,dc=bionicpro,dc=corp
+member: uid=user66,ou=People,dc=bionicpro,dc=corp
+member: uid=user67,ou=People,dc=bionicpro,dc=corp
+member: uid=user68,ou=People,dc=bionicpro,dc=corp
+member: uid=user69,ou=People,dc=bionicpro,dc=corp
+member: uid=user70,ou=People,dc=bionicpro,dc=corp
+member: uid=user71,ou=People,dc=bionicpro,dc=corp
+member: uid=user72,ou=People,dc=bionicpro,dc=corp
+member: uid=user73,ou=People,dc=bionicpro,dc=corp
+member: uid=user74,ou=People,dc=bionicpro,dc=corp
+member: uid=user75,ou=People,dc=bionicpro,dc=corp
+member: uid=admin1,ou=People,dc=bionicpro,dc=corp
+member: uid=prothetic1,ou=People,dc=bionicpro,dc=corp
+
+dn: cn=administrator,ou=Roles,dc=bionicpro,dc=corp
+objectClass: top
+objectClass: groupOfNames
+cn: administrator
+member: uid=admin1,ou=People,dc=bionicpro,dc=corp
+
+dn: cn=prothetic_user,ou=Roles,dc=bionicpro,dc=corp
+objectClass: top
+objectClass: groupOfNames
+cn: prothetic_user
+member: uid=user1,ou=People,dc=bionicpro,dc=corp
+member: uid=user2,ou=People,dc=bionicpro,dc=corp
+member: uid=user3,ou=People,dc=bionicpro,dc=corp
+member: uid=user4,ou=People,dc=bionicpro,dc=corp
+member: uid=user5,ou=People,dc=bionicpro,dc=corp
+member: uid=user6,ou=People,dc=bionicpro,dc=corp
+member: uid=user7,ou=People,dc=bionicpro,dc=corp
+member: uid=user9,ou=People,dc=bionicpro,dc=corp
+member: uid=user10,ou=People,dc=bionicpro,dc=corp
+member: uid=user11,ou=People,dc=bionicpro,dc=corp
+member: uid=user13,ou=People,dc=bionicpro,dc=corp
+member: uid=user14,ou=People,dc=bionicpro,dc=corp
+member: uid=user15,ou=People,dc=bionicpro,dc=corp
+member: uid=user16,ou=People,dc=bionicpro,dc=corp
+member: uid=user17,ou=People,dc=bionicpro,dc=corp
+member: uid=user18,ou=People,dc=bionicpro,dc=corp
+member: uid=user19,ou=People,dc=bionicpro,dc=corp
+member: uid=user20,ou=People,dc=bionicpro,dc=corp
+member: uid=user21,ou=People,dc=bionicpro,dc=corp
+member: uid=user22,ou=People,dc=bionicpro,dc=corp
+member: uid=user23,ou=People,dc=bionicpro,dc=corp
+member: uid=user24,ou=People,dc=bionicpro,dc=corp
+member: uid=user25,ou=People,dc=bionicpro,dc=corp
+member: uid=user26,ou=People,dc=bionicpro,dc=corp
+member: uid=user27,ou=People,dc=bionicpro,dc=corp
+member: uid=user28,ou=People,dc=bionicpro,dc=corp
+member: uid=user29,ou=People,dc=bionicpro,dc=corp
+member: uid=user30,ou=People,dc=bionicpro,dc=corp
+member: uid=user31,ou=People,dc=bionicpro,dc=corp
+member: uid=user32,ou=People,dc=bionicpro,dc=corp
+member: uid=user33,ou=People,dc=bionicpro,dc=corp
+member: uid=user34,ou=People,dc=bionicpro,dc=corp
+member: uid=user35,ou=People,dc=bionicpro,dc=corp
+member: uid=user36,ou=People,dc=bionicpro,dc=corp
+member: uid=user37,ou=People,dc=bionicpro,dc=corp
+member: uid=user38,ou=People,dc=bionicpro,dc=corp
+member: uid=user39,ou=People,dc=bionicpro,dc=corp
+member: uid=user40,ou=People,dc=bionicpro,dc=corp
+member: uid=user41,ou=People,dc=bionicpro,dc=corp
+member: uid=user42,ou=People,dc=bionicpro,dc=corp
+member: uid=user43,ou=People,dc=bionicpro,dc=corp
+member: uid=user44,ou=People,dc=bionicpro,dc=corp
+member: uid=user45,ou=People,dc=bionicpro,dc=corp
+member: uid=user46,ou=People,dc=bionicpro,dc=corp
+member: uid=user47,ou=People,dc=bionicpro,dc=corp
+member: uid=user48,ou=People,dc=bionicpro,dc=corp
+member: uid=user49,ou=People,dc=bionicpro,dc=corp
+member: uid=user50,ou=People,dc=bionicpro,dc=corp
+member: uid=user51,ou=People,dc=bionicpro,dc=corp
+member: uid=user52,ou=People,dc=bionicpro,dc=corp
+member: uid=user53,ou=People,dc=bionicpro,dc=corp
+member: uid=user54,ou=People,dc=bionicpro,dc=corp
+member: uid=user55,ou=People,dc=bionicpro,dc=corp
+member: uid=user56,ou=People,dc=bionicpro,dc=corp
+member: uid=user57,ou=People,dc=bionicpro,dc=corp
+member: uid=user58,ou=People,dc=bionicpro,dc=corp
+member: uid=user59,ou=People,dc=bionicpro,dc=corp
+member: uid=user60,ou=People,dc=bionicpro,dc=corp
+member: uid=user61,ou=People,dc=bionicpro,dc=corp
+member: uid=user62,ou=People,dc=bionicpro,dc=corp
+member: uid=user63,ou=People,dc=bionicpro,dc=corp
+member: uid=user64,ou=People,dc=bionicpro,dc=corp
+member: uid=user65,ou=People,dc=bionicpro,dc=corp
+member: uid=user66,ou=People,dc=bionicpro,dc=corp
+member: uid=user67,ou=People,dc=bionicpro,dc=corp
+member: uid=user68,ou=People,dc=bionicpro,dc=corp
+member: uid=user69,ou=People,dc=bionicpro,dc=corp
+member: uid=user70,ou=People,dc=bionicpro,dc=corp
+member: uid=user71,ou=People,dc=bionicpro,dc=corp
+member: uid=user72,ou=People,dc=bionicpro,dc=corp
+member: uid=user73,ou=People,dc=bionicpro,dc=corp
+member: uid=user74,ou=People,dc=bionicpro,dc=corp
+member: uid=prothetic1,ou=People,dc=bionicpro,dc=corp
+
+dn: cn=ru_user,ou=Roles,dc=bionicpro,dc=corp
+objectClass: top
+objectClass: groupOfNames
+cn: ru_user
+member: uid=user1,ou=People,dc=bionicpro,dc=corp
+member: uid=user3,ou=People,dc=bionicpro,dc=corp
+member: uid=user4,ou=People,dc=bionicpro,dc=corp
+member: uid=user5,ou=People,dc=bionicpro,dc=corp
+member: uid=user7,ou=People,dc=bionicpro,dc=corp
+member: uid=user12,ou=People,dc=bionicpro,dc=corp
+member: uid=user16,ou=People,dc=bionicpro,dc=corp
+member: uid=user17,ou=People,dc=bionicpro,dc=corp
+member: uid=user18,ou=People,dc=bionicpro,dc=corp
+member: uid=user22,ou=People,dc=bionicpro,dc=corp
+member: uid=user33,ou=People,dc=bionicpro,dc=corp
+member: uid=user40,ou=People,dc=bionicpro,dc=corp
+member: uid=user44,ou=People,dc=bionicpro,dc=corp
+member: uid=user46,ou=People,dc=bionicpro,dc=corp
+member: uid=user47,ou=People,dc=bionicpro,dc=corp
+member: uid=user48,ou=People,dc=bionicpro,dc=corp
+member: uid=user58,ou=People,dc=bionicpro,dc=corp
+member: uid=user60,ou=People,dc=bionicpro,dc=corp
+member: uid=user62,ou=People,dc=bionicpro,dc=corp
+member: uid=user69,ou=People,dc=bionicpro,dc=corp
+member: uid=user75,ou=People,dc=bionicpro,dc=corp
+
+dn: cn=kz_user,ou=Roles,dc=bionicpro,dc=corp
+objectClass: top
+objectClass: groupOfNames
+cn: kz_user
+member: uid=user6,ou=People,dc=bionicpro,dc=corp
+member: uid=user11,ou=People,dc=bionicpro,dc=corp
+member: uid=user19,ou=People,dc=bionicpro,dc=corp
+member: uid=user21,ou=People,dc=bionicpro,dc=corp
+member: uid=user41,ou=People,dc=bionicpro,dc=corp
+member: uid=user45,ou=People,dc=bionicpro,dc=corp
+member: uid=user49,ou=People,dc=bionicpro,dc=corp
+member: uid=user61,ou=People,dc=bionicpro,dc=corp
+member: uid=user63,ou=People,dc=bionicpro,dc=corp
+member: uid=user64,ou=People,dc=bionicpro,dc=corp
+
+dn: cn=by_user,ou=Roles,dc=bionicpro,dc=corp
+objectClass: top
+objectClass: groupOfNames
+cn: by_user
+member: uid=user2,ou=People,dc=bionicpro,dc=corp
+member: uid=user14,ou=People,dc=bionicpro,dc=corp
+member: uid=user15,ou=People,dc=bionicpro,dc=corp
+member: uid=user20,ou=People,dc=bionicpro,dc=corp
+member: uid=user29,ou=People,dc=bionicpro,dc=corp
+member: uid=user34,ou=People,dc=bionicpro,dc=corp
+member: uid=user36,ou=People,dc=bionicpro,dc=corp
+member: uid=user37,ou=People,dc=bionicpro,dc=corp
+member: uid=user39,ou=People,dc=bionicpro,dc=corp
+member: uid=user52,ou=People,dc=bionicpro,dc=corp
+member: uid=user57,ou=People,dc=bionicpro,dc=corp
+member: uid=user65,ou=People,dc=bionicpro,dc=corp
+
+dn: cn=ua_user,ou=Roles,dc=bionicpro,dc=corp
+objectClass: top
+objectClass: groupOfNames
+cn: ua_user
+member: uid=user8,ou=People,dc=bionicpro,dc=corp
+member: uid=user13,ou=People,dc=bionicpro,dc=corp
+member: uid=user24,ou=People,dc=bionicpro,dc=corp
+member: uid=user26,ou=People,dc=bionicpro,dc=corp
+member: uid=user27,ou=People,dc=bionicpro,dc=corp
+member: uid=user28,ou=People,dc=bionicpro,dc=corp
+member: uid=user30,ou=People,dc=bionicpro,dc=corp
+member: uid=user31,ou=People,dc=bionicpro,dc=corp
+member: uid=user32,ou=People,dc=bionicpro,dc=corp
+member: uid=user43,ou=People,dc=bionicpro,dc=corp
+member: uid=user53,ou=People,dc=bionicpro,dc=corp
+member: uid=user59,ou=People,dc=bionicpro,dc=corp
+member: uid=user67,ou=People,dc=bionicpro,dc=corp
+member: uid=user70,ou=People,dc=bionicpro,dc=corp
+member: uid=user74,ou=People,dc=bionicpro,dc=corp
+
+dn: cn=ge_user,ou=Roles,dc=bionicpro,dc=corp
+objectClass: top
+objectClass: groupOfNames
+cn: ge_user
+member: uid=user9,ou=People,dc=bionicpro,dc=corp
+member: uid=user10,ou=People,dc=bionicpro,dc=corp
+member: uid=user23,ou=People,dc=bionicpro,dc=corp
+member: uid=user25,ou=People,dc=bionicpro,dc=corp
+member: uid=user35,ou=People,dc=bionicpro,dc=corp
+member: uid=user38,ou=People,dc=bionicpro,dc=corp
+member: uid=user42,ou=People,dc=bionicpro,dc=corp
+member: uid=user50,ou=People,dc=bionicpro,dc=corp
+member: uid=user51,ou=People,dc=bionicpro,dc=corp
+member: uid=user54,ou=People,dc=bionicpro,dc=corp
+member: uid=user55,ou=People,dc=bionicpro,dc=corp
+member: uid=user56,ou=People,dc=bionicpro,dc=corp
+member: uid=user66,ou=People,dc=bionicpro,dc=corp
+member: uid=user68,ou=People,dc=bionicpro,dc=corp
+member: uid=user71,ou=People,dc=bionicpro,dc=corp
+member: uid=user72,ou=People,dc=bionicpro,dc=corp
+member: uid=user73,ou=People,dc=bionicpro,dc=corp
+
